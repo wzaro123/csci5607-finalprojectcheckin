@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Final Project Check-in - Waleed Zaro</title>
+</head>
+<body>
+    <h1>CSCI 5607 Final Project Check-in</h1>
+    <p><strong>Student:</strong> Waleed Zaro</p>
+    <p><strong>Date:</strong> December 3, 2024</p>
+    <p><strong>Working:</strong> Solo</p>
+
+    <h2>Project Description (50 points)</h2>
+    <p>
+        I will implement a real-time 3D particle system simulator using OpenGL and custom shaders. The application will render multiple particle effects, such as fire, water fountains, smoke, fireworks, and snow. The first-person camera of the user will be used to view the various particle effects from different angles, and keyboard controls will be used for switching between the different effect presets. The particle system will showcase time-based animation, physics simulation, gravity, velocity, alpha blending, and rendering on the GPU with thousands of particles running at 60 frames per second. This project is very different from any previous projects: Project 1 was 2D geometry, Project 3 was offline ray tracing, Project 4 was a static maze game, and this focuses on dynamic real-time particle animation.
+    </p>
+
+    <h2>Progress Plan or Update (30 points)</h2>
+    
+    <h3>Milestones</h3>
+    <ul>
+        <li><strong>Phase 1:</strong> Set up OpenGL, build a basic particle system, render 1000 colored points</li>
+        <li><strong>Phase 2:</strong> Add textures, blending, point sprites, simple fire/smoke/fountain effects, and camera controls</li>
+        <li><strong>Phase 3:</strong> Add fireworks and snow, optimize for 5000+ particles, show FPS/particle count, add live controls</li>
+        <li><strong>Phase 4:</strong> Record a short demo video, take screenshots, write a brief report, make submission page</li>
+    </ul>
+
+    <h3>Biggest Concerns</h3>
+    <ol>
+        <li><strong>Performance:</strong> Unsure if 60fps with 5000+ particles is realistic. I’ll test CPU updates first and switch to GPU if needed, or lower the particle count.</li>
+        <li><strong>Alpha Blending:</strong> Lots of overlapping particles may cause transparency issues. I’ll use simple additive blending for effects like fire to avoid sorting problems.</li>
+        <li><strong>Time Management:</strong> I want to avoid over-scoping. I’ll finish a basic fire and fountain first, then add extras if there’s time.</li>
+    </ol>
+
+
+    <h2>Expected Result / Image of Progress (20 points)</h2>
+    
+    <h3>Visual Description</h3>
+    <p>
+        The final application will show a 3D scene from a first-person perspective with a textured ground plane. Multiple particle emitters will be visible:
+    </p>
+    <ul>
+        <li><strong>Fire:</strong> Orange/red particles rising upward, shrinking and darkening over time</li>
+        <li><strong>Fountain:</strong> Blue particles shooting upward in a cone, following parabolic gravity arcs</li>
+        <li><strong>Smoke:</strong> Large gray/white particles rising slowly with low opacity</li>
+        <li><strong>Fireworks:</strong> Colored particles exploding outward from a point, fading as they age</li>
+        <li><strong>Snow:</strong> Small white particles falling gently with horizontal drift</li>
+    </ul>
+    <p>
+        UI overlay will show FPS and particle count. Controls: WASD for movement, mouse for camera, 1-5 to switch effects, Space to pause.
+    </p>
+
+    <h3>Progress Screenshots</h3>
+    <p><img src="Screenshot 2025-12-03 232656.png" alt="Particle System Screenshot 1" style="max-width: 100%; height: auto;"></p>
+    <p><img src="Screenshot 2025-12-03 232840.png" alt="Particle System Screenshot 2" style="max-width: 100%; height: auto;"></p>
+
+    <h3>Technical Specifications</h3>
+    <ul>
+        <li>Target: 60 FPS with 5000-10000 particles</li>
+        <li>OpenGL 3.3+ with GLSL shaders</li>
+        <li>Particle properties: position, velocity, lifetime, age, size, color</li>
+        <li>Physics: Euler integration, gravity, velocity</li>
+        <li>Rendering: Point sprites, alpha blending, depth testing</li>
+    </ul>
+
+</body>
+</html>
